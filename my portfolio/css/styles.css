@@ -1,0 +1,59 @@
+:root{
+  --bg: #224b2c;
+  --text: #111827;
+  --primary: #0b0b0c;
+  --muted: #44dd15;
+  --card: #0fd177;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;color:var(--text);background:var(--bg);line-height:1.5}
+.container{max-width:1000px;margin:0 auto;padding:1rem}
+.site-header{border-bottom:1px solid #e6e9ef}
+.site-header .container{display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:1.1rem;margin:0}
+.nav a{margin-left:1rem;text-decoration:none;color:var(--muted);font-weight:600}
+#themeToggle{background:none;border:0;font-size:1.2rem;cursor:pointer}
+.hero{display:grid;grid-template-columns:120px 1fr;gap:1rem;align-items:center;padding:2rem 0}
+.avatar{width:120px;height:120px;border-radius:12px;object-fit:cover;border:4px solid var(--card)}
+.btn{display:inline-block;padding:.6rem .9rem;border-radius:8px;background:var(--primary);color:white;text-decoration:none;margin-right:.5rem}
+.btn.secondary{background:transparent;color:var(--primary);border:2px solid var(--primary)}
+.btn:hover {background: #0dbb41;transform: scale(1.05);transition: all 0.3s ease;}
+.btn.secondary:hover {background: var(white);color: white;transform: scale(1.05);}
+.about, .projects, .contact{padding:2rem 0;border-top:1px solid #eef2f6}
+.skills{display:flex;gap:.5rem;list-style:none;padding:0;margin:.5rem 0 0 0}
+.skills li{background:var(--card);padding:.4rem .6rem;border-radius:6px;font-size:.9rem}
+.project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+.project-card{background:var(--card);padding:1rem;border-radius:10px}
+.contact form{display:grid;gap:.6rem;max-width:600px}
+input, textarea{padding:.6rem;border:1px solid #175ec9;border-radius:6px;font:inherit}
+.site-footer{text-align:center;padding:1rem 0;border-top:1px solid #e6e9ef;font-size:.9rem;color:var(--muted)}
+
+/* Social media section */
+.social {
+  text-align: center;
+  padding: 2rem 0;
+}
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.social-links a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: transform 0.2s, color 0.2s;
+}
+.social-links a:hover {
+  transform: scale(1.2);
+  color: #1d4ed8;
+}
+.fa-telegram { color: #0088cc; }
+.fa-whatsapp { color: #25D366; }
+.fa-facebook { color: #1877F2; }
+
+@media (max-width:640px){
+  .hero{grid-template-columns:1fr;text-align:center}
+  .avatar{margin:0 auto}
+  .nav{display:none}
+}

@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Olatunji Ayomide — Full Stack Developer</title>
+  <meta name="description" content="Portfolio of Olatunji Ayomide — Full Stack Developer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">Olatunji Ayomide</h1>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="themeToggle" aria-label="Toggle theme">🌓</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero container">
+      <img src="images/profile.jpeg.jpg" alt="Olatunji Ayomide portrait" class="avatar" />
+      <div class="hero-content">
+        <h2>Hi, I'm Olatunji — Full Stack Developer</h2>
+        <p>I build responsive web apps with HTML, CSS ,JAVASCRIPT & PYTHON.</p>
+        <a class="btn" href="#projects">View Projects</a>
+        <a class="btn secondary" href="mailto:ovars2009@gmail.com">Hire me</a>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h3>About</h3>
+      <p>Full stack developer focusing on web interfaces, performance and accessible apps. Technologies: HTML, CSS, JavaScript & python.</p>
+      <ul class="skills">
+        <li>HTML5</li>
+        <li>CSS (Flexbox & Grid)</li>
+        <li>JavaScript</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="projects container">
+      <h3>Projects</h3>
+      <div class="project-grid" id="projectGrid">
+        <div class="project-card">
+        <img src="images/profile 2 (1).jpeg"
+        alt="currency converter app"
+        style="width: 100%;border-radius: 8px;">
+        <h4>CUURENCY CONVERTER</h4>
+        <P>An OP digital currency converter builts with html,css,javascript to convert currencies using live rates.</P>
+        <A href="https://ayomide841.github.io/currencyay/"
+        target="_blank" class="btn secondary">view project</A>
+        </div>
+        
+        <div class="project-card">
+          <img src="images/profile 3.jpeg"
+          alt="GITHUB FINDER TOOL"
+          style="width: 100%;border-radius: 2px;">
+          <h4>GITHUB FINDER</h4>
+          <P>A Github finder tool built with html,css,javascript to find top repositories of github users</P>
+          <A href="https://ayomide841.github.io/Githubfinderayomide/"
+          target="_blank" class="btn secondary">view project</A>
+  
+        </div>
+      
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h3>Contact</h3>
+      <p>Want to work together? Email me at <a href="mailto:ovars2009@gmail.com">ovars2009@gmail.com</a></p>
+      <form id="contactForm" aria-label="Contact form">
+        <label>
+          <span>Name</span>
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          <span>Message</span>
+          <textarea name="message" rows="4" required></textarea>
+        </label>
+        <button type="submit" class="btn">Send</button>
+        <p id="formStatus" class="form-status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section id="social" class="social container">
+      <h3>Connect with me</h3>
+      <div class="social-links">
+        <a href="https://t.me/Lokonsin" target="_blank" aria-label="Telegram">
+          <i class="fa-brands fa-telegram fa-2x"></i>
+        </a>
+        <a href="https://wa.me/2349067834129" target="_blank" aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp fa-2x"></i>
+        </a>
+        <a href="https://facebook.com/ayomide.olatunji.761806" target="_blank" aria-label="Facebook">
+          <i class="fa-brands fa-facebook fa-2x"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Olatunji Ayomide — Full Stack Developer</small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
